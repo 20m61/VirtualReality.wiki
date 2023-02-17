@@ -1,1 +1,1 @@
-Welcome to the VirtualReality wiki!
+[仮想現実.net](https://xn--xnq422a56df3w.net)
